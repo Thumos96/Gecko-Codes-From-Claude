@@ -1,0 +1,13 @@
+GP6P01
+Mario Party 6 (Europe) (En,Fr,De,Es,It)
+
+$Double Walk Speed [gamemasterplc, PAL port by Claude]
+041556D0 38030002
+
+$Faster Coin Gain and Loss [gamemasterplc, PAL port by Claude]
+0417E338 60000000
+0415EBC8 60000000
+0415EBD0 60000000
+
+$Instant Text Display [Celerizer, PAL port by Claude]
+0404FB38 38000000

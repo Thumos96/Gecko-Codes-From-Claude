@@ -1,0 +1,5 @@
+RMCP01
+Mario Kart Wii (Europe, Australia) (En,Fr,De,Es,It)
+
+$Skip Course Flyover [Claude]
+045333B0 4800003C
